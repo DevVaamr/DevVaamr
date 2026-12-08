@@ -18,8 +18,6 @@ Passionate about building software, solving real-world problems, and exploring m
 
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=20232A)
 
-↳ Core Technologies
-
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
@@ -87,16 +85,6 @@ Exploring intelligent agents, advanced automation workflows, and AI-driven inter
 
 ---
 
-<p align="center">
-  <i>"Building today. Innovating tomorrow."</i>
-</p>
-
-<p align="center">
-  Thanks for visiting my profile! 
-</p>
-
-
----
 
 <p align="center">
   <i>"Building today. Innovating tomorrow."</i>
