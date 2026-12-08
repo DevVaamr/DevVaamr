@@ -53,13 +53,48 @@ Exploring intelligent agents, advanced automation workflows, and AI-driven inter
 
 ---
 
-## 📊 GitHub Overview
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=DevVaamr&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
+---
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=DevVaamr&layout=compact&theme=tokyonight&hide_border=true)
+## 🌐 Let's Connect
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=DevVaamr&theme=tokyonight&hide_border=true)
+<p align="left">
+  <a href="https://www.linkedin.com/in/amr-hanafy-712389248/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/DevVaamr" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="https://www.facebook.com/YOUR_USERNAME" target="_blank">
+    <img src="https://img.shields.io/badge/Facebook-0866FF?style=flat&logo=facebook&logoColor=white" alt="Facebook"/>
+  </a>
+  <a href="https://www.instagram.com/YOUR_USERNAME" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white" alt="Instagram"/>
+  </a>
+  <a href="https://x.com/YOUR_USERNAME" target="_blank">
+    <img src="https://img.shields.io/badge/X-000000?style=flat&logo=x&logoColor=white" alt="X"/>
+  </a>
+  <a href="https://www.youtube.com/@YOUR_USERNAME" target="_blank">
+    <img src="https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white" alt="YouTube"/>
+  </a>
+  <a href="https://www.t.me/YOUR_USERNAME" target="_blank">
+    <img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat&logo=telegram&logoColor=white" alt="Telegram"/>
+  </a>
+  <a href="mailto:YOUR_EMAIL@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <i>"Building today. Innovating tomorrow."</i>
+</p>
+
+<p align="center">
+  Thanks for visiting my profile! 
+</p>
+
 
 ---
 
